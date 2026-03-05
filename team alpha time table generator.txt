@@ -1,0 +1,255 @@
+Live Demo : https://app-a1oqv05mx4ox.appmedo.com/admin
+
+# University Timetable Generator – Project Documentation
+
+## Project Title
+
+**University Timetable Generator Web Application**
+
+## Developed By
+
+This project was designed and developed as a web-based solution to automate university timetable creation.
+
+The application was built using modern web technologies including **Google AI tools for development assistance, Gravity-based form systems for data input, and Firebase as the backend database** to store and manage scheduling data.
+
+---
+
+# Introduction
+
+The **University Timetable Generator** is a web-based system designed to automate the process of creating weekly academic schedules for universities. Preparing timetables manually is often time-consuming and prone to errors such as classroom conflicts, professor double-bookings, and overlapping class schedules.
+
+This project provides an intelligent solution that automatically generates structured and conflict-free timetables based on available data such as professors, classrooms, courses, and departments.
+
+The system simplifies scheduling tasks for administrators while providing easy timetable access for students and faculty.
+
+---
+
+# Objectives
+
+The main objectives of this project are:
+
+• To automate the university timetable creation process
+• To eliminate scheduling conflicts between professors, classrooms, and courses
+• To reduce the time required for manual scheduling
+• To provide a centralized system for managing academic schedules
+• To allow students to easily view their weekly class timetable
+
+---
+
+# Problem Statement
+
+Traditional timetable preparation in many educational institutions is performed manually using spreadsheets or paperwork. This often leads to various issues such as:
+
+• Overlapping classes
+• Double booking of professors
+• Classroom allocation conflicts
+• Difficulty in modifying schedules
+• Significant time consumption for timetable preparation
+
+The University Timetable Generator solves these problems by automatically generating schedules using predefined constraints and stored academic data.
+
+---
+
+# System Overview
+
+The system allows administrators to enter information related to professors, courses, classrooms, departments, and time slots. Based on this information, the application generates a weekly timetable while ensuring that no conflicts occur.
+
+Students and faculty members can then view the generated timetable through the web interface.
+
+---
+
+# Key Features
+
+## 1. Automatic Timetable Generation
+
+The system automatically generates weekly timetables while ensuring:
+
+• Professors are not scheduled for multiple classes simultaneously
+• Classrooms are not double booked
+• Student groups do not have overlapping classes
+
+---
+
+## 2. Department-Based Scheduling
+
+Timetables are organized according to academic departments such as:
+
+• Computer Science
+• Mechanical Engineering
+• Electrical Engineering
+• Civil Engineering
+
+Each department has its own separate timetable.
+
+---
+
+## 3. Professor Management
+
+The system allows administrators to add and manage professors with details such as:
+
+• Professor name
+• Department
+• Subjects taught
+• Availability schedule
+
+---
+
+## 4. Course Management
+
+Courses can be managed with information including:
+
+• Course name
+• Course code
+• Duration of class
+• Assigned professor
+• Required classroom type
+
+---
+
+## 5. Classroom Management
+
+Administrators can manage classroom information including:
+
+• Room number
+• Seating capacity
+• Room type (lecture hall or laboratory)
+
+---
+
+## 6. Timetable Visualization
+
+The generated timetable is displayed in a structured weekly grid showing:
+
+• Days of the week
+• Time slots
+• Course name
+• Assigned professor
+• Classroom number
+
+---
+
+## 7. Conflict Detection
+
+The system prevents scheduling conflicts such as:
+
+• Professor double bookings
+• Classroom conflicts
+• Overlapping student schedules
+
+---
+
+## 8. Export and Print Options
+
+Users can export timetables as:
+
+• PDF documents
+• Excel sheets
+• Printable schedules
+
+---
+
+# Technologies Used
+
+## Frontend
+
+• Web interface built using modern website development tools
+• Interactive forms using **Gravity-based form systems**
+
+## Backend
+
+• Application logic supported with **Google AI assisted development tools**
+
+## Database
+
+• **Firebase Realtime Database / Firestore** used to store and manage:
+
+* Professors
+* Courses
+* Classrooms
+* Departments
+* Generated timetables
+
+Firebase ensures fast data retrieval, scalability, and real-time updates.
+
+---
+
+# Database Structure
+
+## Professors
+
+• Professor ID
+• Name
+• Department
+• Subjects
+• Availability
+
+## Courses
+
+• Course ID
+• Course Name
+• Course Code
+• Duration
+• Assigned Professor
+• Required Room Type
+
+## Classrooms
+
+• Room ID
+• Room Number
+• Capacity
+• Room Type
+
+## Departments
+
+• Department ID
+• Department Name
+
+## Timetable
+
+• Department
+• Semester
+• Day
+• Time Slot
+• Course
+• Professor
+• Classroom
+
+---
+
+# System Workflow
+
+1. Administrator logs into the system.
+2. Admin enters information about professors, courses, classrooms, and departments.
+3. The system stores all data in **Firebase database**.
+4. The timetable generator processes the data and assigns courses to available time slots.
+5. The generated timetable is displayed in a weekly grid format.
+6. Students and faculty can view the final timetable online.
+
+---
+
+# Advantages
+
+• Reduces time required to create timetables
+• Eliminates scheduling conflicts
+• Improves scheduling efficiency
+• Provides easy timetable management
+• Allows quick updates and modifications
+
+---
+
+# Future Enhancements
+
+• AI-powered timetable optimization
+• Mobile application for students
+• Integration with university ERP systems
+• Real-time timetable notifications
+• Attendance and classroom management integration
+
+---
+
+# Conclusion
+
+The **University Timetable Generator** provides an efficient solution for managing academic schedules in universities. By automating timetable creation and using a **Firebase database for real-time data storage**, the system significantly reduces manual effort and prevents scheduling conflicts.
+
+This project demonstrates how modern web technologies, including **Google AI-assisted development tools, Gravity-based form systems, and Firebase**, can be combined to build scalable and intelligent educational management systems.
+
